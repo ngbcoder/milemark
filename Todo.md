@@ -95,13 +95,13 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.6.8 Add content descriptions for mode icons — _done when TalkBack announces the mode_
 
 ### 0.7 Components: selection & status (ui.md §4)
-- [ ] 0.7.1 Build `FilterPill` segmented capsule on navy — _done when segments render_
-- [ ] 0.7.2 Add the active segment style (blue fill, white text) — _done when selection is visible_
-- [ ] 0.7.3 Build `ModeChip` unselected (40% border and text) — _done when it renders_
-- [ ] 0.7.4 Build `ModeChip` selected (filled) — _done when it toggles cleanly_
-- [ ] 0.7.5 Build `PendingBadge` orange capsule with ground text — _done when a count renders_
-- [ ] 0.7.6 Hide `PendingBadge` at zero — _done when no space is reserved_
-- [ ] 0.7.7 Add dark-theme previews for pill, chips and badge — _done when they render_
+- [x] 0.7.1 Build `FilterPill` segmented capsule on navy — _done when segments render_
+- [x] 0.7.2 Add the active segment style (blue fill, white text) — _done when selection is visible_
+- [x] 0.7.3 Build `ModeChip` unselected (40% border and text) — _done when it renders_
+- [x] 0.7.4 Build `ModeChip` selected (filled) — _done when it toggles cleanly_
+- [x] 0.7.5 Build `PendingBadge` orange capsule with ground text — _done when a count renders_
+- [x] 0.7.6 Hide `PendingBadge` at zero — _done when no space is reserved_
+- [x] 0.7.7 Add dark-theme previews for pill, chips and badge — _done when they render_
 
 ### 0.8 Components: data display (ui.md §4)
 - [ ] 0.8.1 Build `StatBlock` value over overline — _done when it renders_
