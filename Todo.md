@@ -38,7 +38,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 
 ### 0.2 Gradle project
 - [x] 0.2.1 Add Gradle wrapper pinned to 9.9.0 — _done: AGP 9.5 needs Gradle ≥9.6, and JDK 25 rules out 8.x_
-- [ ] 0.2.2 Add `settings.gradle.kts` with `pluginManagement` and `dependencyResolutionManagement` — _done when Gradle configures without warnings_
+- [x] 0.2.2 Add `settings.gradle.kts` with `pluginManagement` and `dependencyResolutionManagement` — _done: repositories centralized, project repos forbidden_
 - [ ] 0.2.3 Declare `include(":app")` in settings — _done when Gradle discovers the app module_
 - [ ] 0.2.4 Add root `build.gradle.kts` declaring plugin aliases with `apply false` — _done when `./gradlew help` succeeds_
 - [ ] 0.2.5 Create `gradle/libs.versions.toml` with AGP, Kotlin, KSP, Compose BOM, Room, Navigation, DataStore and MapLibre — _done when every alias resolves_
