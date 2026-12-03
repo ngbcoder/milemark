@@ -77,9 +77,9 @@ Open decisions that block work are listed at the bottom and referenced by task.
 
 ### 0.5 Typography, shape, spacing (ui.md §3.3–3.4)
 - [ ] 0.5.1 Bundle Inter (variable or static weights) — _done when the font loads in Compose_
-- [ ] 0.5.2 Create `Type.kt` roles: display 28/700, stat 22–24/700, title 17/600, body 14–16, caption 12/400, overline 11/600 — _done when a preview renders each role_
+- [x] 0.5.2 Create `Type.kt` roles: display 28/700, stat 22–24/700, title 17/600, body 14–16, caption 12/400, overline 11/600 — _done when a preview renders each role_
 - [ ] 0.5.3 Enable tabular figures for stat and distance styles — _done when digits stop jittering_
-- [ ] 0.5.4 Create `Shape.kt`: card 16, sheet top 24, input 12, pill full, cover 20 — _done when applied by components_
+- [~] 0.5.4 Create `Shape.kt`: card 16, sheet top 24, input 12, pill full, cover 20 — _done when applied by components_
 - [ ] 0.5.5 Create spacing tokens: 8 dp grid, 16 dp gutters, 44 dp touch target — _done when used by components_
 - [ ] 0.5.6 Wire typography and shapes into the app theme — _done when previews pick them up_
 - [ ] 0.5.7 Verify text contrast ≥4.5:1 on navy and ground — _done when the audit passes_
