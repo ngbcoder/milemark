@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "milemark"
+include(":app")
