@@ -37,7 +37,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.1.8 Resolve every Open Decision with the user — _done: eight decisions plus the onboarding shape recorded below_
 
 ### 0.2 Gradle project
-- [ ] 0.2.1 Add Gradle wrapper pinned to a stable 8.x release — _done when `./gradlew --version` prints the pinned version_
+- [x] 0.2.1 Add Gradle wrapper pinned to 9.9.0 — _done: AGP 9.5 needs Gradle ≥9.6, and JDK 25 rules out 8.x_
 - [ ] 0.2.2 Add `settings.gradle.kts` with `pluginManagement` and `dependencyResolutionManagement` — _done when Gradle configures without warnings_
 - [ ] 0.2.3 Declare `include(":app")` in settings — _done when Gradle discovers the app module_
 - [ ] 0.2.4 Add root `build.gradle.kts` declaring plugin aliases with `apply false` — _done when `./gradlew help` succeeds_
