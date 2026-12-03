@@ -43,7 +43,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.2.4 Add root `build.gradle.kts` declaring plugin aliases with `apply false` — _done when `./gradlew help` succeeds_
 - [x] 0.2.5 Create `gradle/libs.versions.toml` with AGP, Kotlin, KSP, Compose BOM, Room, Navigation, DataStore and MapLibre — _done: catalog parses and pins the toolchain_
 - [x] 0.2.6 Add `gradle.properties` with AndroidX, Kotlin style and JVM args — _done when the build reads them_
-- [ ] 0.2.7 Add `local.properties` template and confirm it stays ignored — _done when `git status` stays clean_
+- [x] 0.2.7 Add `local.properties` template and confirm it stays ignored — _done when `git status` stays clean_
 - [ ] 0.2.8 Verify `./gradlew help` on a clean checkout — _done when the wrapper downloads and exits 0_
 
 ### 0.3 App module & build config
