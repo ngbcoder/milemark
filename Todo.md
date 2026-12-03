@@ -85,14 +85,14 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 0.5.7 Verify text contrast ≥4.5:1 on navy and ground — _done when the audit passes_
 
 ### 0.6 Mode icons (ui.md §3.5)
-- [ ] 0.6.1 Add the plane stroke icon — _done when it renders at 2 dp_
-- [ ] 0.6.2 Add the train stroke icon — _done when it renders at 2 dp_
-- [ ] 0.6.3 Add the car stroke icon — _done when it renders at 2 dp_
-- [ ] 0.6.4 Add the bus stroke icon — _done when it renders at 2 dp_
-- [ ] 0.6.5 Add the ferry stroke icon — _done when it renders at 2 dp_
-- [ ] 0.6.6 Add the other/fallback icon — _done when it renders_
-- [ ] 0.6.7 Build `ModeCircle` (36–40 dp, 15% tint fill, full-color icon) — _done when all six modes render_
-- [ ] 0.6.8 Add content descriptions for mode icons — _done when TalkBack announces the mode_
+- [x] 0.6.1 Add the plane stroke icon — _done when it renders at 2 dp_
+- [x] 0.6.2 Add the train stroke icon — _done when it renders at 2 dp_
+- [x] 0.6.3 Add the car stroke icon — _done when it renders at 2 dp_
+- [x] 0.6.4 Add the bus stroke icon — _done when it renders at 2 dp_
+- [x] 0.6.5 Add the ferry stroke icon — _done when it renders at 2 dp_
+- [x] 0.6.6 Add the other/fallback icon — _done when it renders_
+- [~] 0.6.7 Build `ModeCircle` (36–40 dp, 15% tint fill, full-color icon) — _done when all six modes render_
+- [x] 0.6.8 Add content descriptions for mode icons — _done when TalkBack announces the mode_
 
 ### 0.7 Components: selection & status (ui.md §4)
 - [ ] 0.7.1 Build `FilterPill` segmented capsule on navy — _done when segments render_
