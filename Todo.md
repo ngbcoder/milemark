@@ -48,21 +48,21 @@ Open decisions that block work are listed at the bottom and referenced by task.
 
 ### 0.3 App module & build config
 - [x] 0.3.1 Create `app/build.gradle.kts` with `com.android.application` — _done when Gradle configures the module_
-- [ ] 0.3.2 Apply Kotlin Android and Compose compiler plugins — _done when Kotlin and Compose tasks appear_
-- [ ] 0.3.3 Set `namespace` to `org.hoid.milemark` — _done when the module configures_
-- [ ] 0.3.4 Set `applicationId` to `org.hoid.milemark` — _done when the debug APK installs_
-- [ ] 0.3.5 Set `compileSdk` to the latest stable API — _done when configuration resolves_
-- [ ] 0.3.6 Set `minSdk` to 26 (Android 8.0) — _done when configuration resolves_
-- [ ] 0.3.7 Set `targetSdk` to the latest stable API — _done when configuration resolves_
-- [ ] 0.3.8 Enable the Compose build feature and set JVM target 17 — _done when Kotlin compiles_
-- [ ] 0.3.9 Add Compose BOM, Material 3, activity-compose and lifecycle-runtime-compose — _done when imports resolve_
-- [ ] 0.3.10 Add `AndroidManifest.xml` with the launcher activity — _done when the manifest merges_
-- [ ] 0.3.11 Add `MainActivity` with empty Compose content — _done when the app launches_
-- [ ] 0.3.12 Add an adaptive launcher icon placeholder — _done when the icon shows on the launcher_
-- [ ] 0.3.13 Define debug and release build types — _done when both variants configure_
+- [x] 0.3.2 Apply Kotlin Android and Compose compiler plugins — _done when Kotlin and Compose tasks appear_
+- [x] 0.3.3 Set `namespace` to `org.hoid.milemark` — _done when the module configures_
+- [x] 0.3.4 Set `applicationId` to `org.hoid.milemark` — _done when the debug APK installs_
+- [x] 0.3.5 Set `compileSdk` to the latest stable API — _done when configuration resolves_
+- [x] 0.3.6 Set `minSdk` to 26 (Android 8.0) — _done when configuration resolves_
+- [x] 0.3.7 Set `targetSdk` to the latest stable API — _done when configuration resolves_
+- [x] 0.3.8 Enable the Compose build feature and set JVM target 17 — _done when Kotlin compiles_
+- [x] 0.3.9 Add Compose BOM, Material 3, activity-compose and lifecycle-runtime-compose — _done when imports resolve_
+- [x] 0.3.10 Add `AndroidManifest.xml` with the launcher activity — _done when the manifest merges_
+- [x] 0.3.11 Add `MainActivity` with empty Compose content — _done when the app launches_
+- [x] 0.3.12 Add an adaptive launcher icon placeholder — _done when the icon shows on the launcher_
+- [x] 0.3.13 Define debug and release build types — _done when both variants configure_
 - [ ] 0.3.14 Add a signing config stub reading `keystore.properties` when present — _done when release configures without secrets_
 - [ ] 0.3.15 Ignore `keystore.properties` and signing material — _done when `git status` stays clean_
-- [ ] 0.3.16 Verify `./gradlew :app:assembleDebug` — _done when a debug APK is produced_
+- [x] 0.3.16 Verify `./gradlew :app:assembleDebug` — _done when a debug APK is produced_
 
 ### 0.4 Color tokens (ui.md §3.1–3.2)
 - [ ] 0.4.1 Add base tokens `ground`, `navy`, `blue`, `orange`, `green` from `ui.md §3.1`, retiring the old palette — _done when `Color.kt` compiles and no old hex remains_
