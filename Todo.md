@@ -65,12 +65,12 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.3.16 Verify `./gradlew :app:assembleDebug` — _done when a debug APK is produced_
 
 ### 0.4 Color tokens (ui.md §3.1–3.2)
-- [ ] 0.4.1 Add base tokens `ground`, `navy`, `blue`, `orange`, `green` from `ui.md §3.1`, retiring the old palette — _done when `Color.kt` compiles and no old hex remains_
-- [ ] 0.4.2 Add derived tints `navy-deep`, `navy-raised`, `line`, `line-strong`, `text`, `text-muted`, `flight-tint`, `ferry` — _done when all tokens are defined once_
-- [ ] 0.4.3 Build the dark Material 3 `ColorScheme` from tokens — _done when `MaterialTheme` uses it_
-- [ ] 0.4.4 Add transit-mode → color mapping for flight, train, car, bus, ferry, other — _done when all six resolve_
-- [ ] 0.4.5 Add mode line-style metadata (solid, dashed 5-on/5-off, lift, glow) — _done when every mode maps to a color and style_
-- [ ] 0.4.6 Add semantic aliases (primary, success, attention) — _done when the theme uses them_
+- [x] 0.4.1 Add base tokens `ground`, `navy`, `blue`, `orange`, `green` from `ui.md §3.1`, retiring the old palette — _done when `Color.kt` compiles and no old hex remains_
+- [x] 0.4.2 Add derived tints `navy-deep`, `navy-raised`, `line`, `line-strong`, `text`, `text-muted`, `flight-tint`, `ferry` — _done when all tokens are defined once_
+- [x] 0.4.3 Build the dark Material 3 `ColorScheme` from tokens — _done when `MaterialTheme` uses it_
+- [x] 0.4.4 Add transit-mode → color mapping for flight, train, car, bus, ferry, other — _done when all six resolve_
+- [x] 0.4.5 Add mode line-style metadata (solid, dashed 5-on/5-off, lift, glow) — _done when every mode maps to a color and style_
+- [x] 0.4.6 Add semantic aliases (primary, success, attention) — _done when the theme uses them_
 - [ ] 0.4.7 Finalize the ferry color as pale dashed `#CFD8F0`, with no sixth color — _done when the token and dash metadata match_
 - [ ] 0.4.8 Confirm v1 is dark-only — _done when no light color scheme is referenced_
 - [ ] 0.4.9 Confirm `ui.md` is authoritative for UI colors and retire the old palette — _done when `design.md` points at `ui.md §3.2`_
