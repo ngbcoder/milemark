@@ -60,8 +60,8 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.3.11 Add `MainActivity` with empty Compose content — _done when the app launches_
 - [x] 0.3.12 Add an adaptive launcher icon placeholder — _done when the icon shows on the launcher_
 - [x] 0.3.13 Define debug and release build types — _done when both variants configure_
-- [ ] 0.3.14 Add a signing config stub reading `keystore.properties` when present — _done when release configures without secrets_
-- [ ] 0.3.15 Ignore `keystore.properties` and signing material — _done when `git status` stays clean_
+- [x] 0.3.14 Add a signing config stub reading `keystore.properties` when present — _done when release configures without secrets_
+- [x] 0.3.15 Ignore `keystore.properties` and signing material — _done when `git status` stays clean_
 - [x] 0.3.16 Verify `./gradlew :app:assembleDebug` — _done when a debug APK is produced_
 
 ### 0.4 Color tokens (ui.md §3.1–3.2)
