@@ -176,9 +176,12 @@ Units (km or mi), home base, detection master pause, notification behavior while
 
 Two formats, 1080×1920 and 1080×1350, `ground` background, globe snapshot with all routes in mode colors, top four stats in stat-block style, small wordmark. No ads, no watermark requirement. Rendered off-screen from the same Compose tree as the screen, so the colors always match.
 
-## 10. Open questions
+## 10. Resolved decisions
 
-1. Ferry color: keep the pale dashed line, or introduce a sixth palette color for a stronger distinction?
-2. Bottom navigation or the current passport-button-on-the-globe pattern for reaching Passport and Settings?
-3. Light theme in v1, or dark only until after launch?
-4. Whether the earlier UI.md palette (`#121113`, `#6096BA`, `#A3CEF1`, `#FDCA40`) is retired in favor of the palette in section 3.1.
+All earlier open questions are resolved; the record lives in `Todo.md`.
+
+- Ferry keeps the pale dashed line; no sixth palette color.
+- Navigation stays the passport-button-on-the-globe pattern; no bottom bar.
+- v1 is dark only.
+- The earlier palette is retired in favor of section 3.1.
+- Section 3.2 is authoritative for route colors and line styles.

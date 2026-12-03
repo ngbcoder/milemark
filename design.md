@@ -26,12 +26,12 @@ Because the app is **always free with no recurring server budget**, metered comm
 ## 3. Core User Flows & Screen Specifications
 
 ### 3.1 Screen A: The 3D Globe (Home Screen)
-* **Visual Aesthetic:** Full-bleed dark-mode 3D globe (`#080B12` ocean, `#141923` landmasses, `#242C3D` subtle borders) with a soft atmospheric horizon glow.
-* **Route Rendering (Color-Coded by Transit Mode):**
-  * **Flights (`FLIGHT`):** Glowing cyan/electric-blue **Great Circle arcs** (`#00E5FF`) elevated slightly off the globe surface.
-  * **Trains / Rail (`TRAIN`):** Warm amber/gold station-to-station or recorded tracks (`#FFB300`).
-  * **Road Trips (`CAR` / `BUS`):** Emerald green polylines (`#00E676`) following recorded GPS paths.
-  * **Ferries / Sea (`FERRY`):** Coral/magenta dashed maritime paths (`#FF4081`).
+* **Visual Aesthetic:** Full-bleed dark-mode 3D globe (ocean `ground`, landmasses `navy`, subtle borders `line`) with a soft atmospheric horizon glow in `blue`.
+* **Route Rendering (Color-Coded by Transit Mode):** UI colors and line styles are defined in `ui.md` §3.2 and are authoritative there.
+  * **Flights (`FLIGHT`):** Solid `flight-tint` **Great Circle arcs**, lifted slightly off the globe surface with a soft glow.
+  * **Trains / Rail (`TRAIN`):** Solid `orange` station-to-station or recorded tracks.
+  * **Road Trips (`CAR` / `BUS`):** Solid `green` polylines following recorded GPS paths.
+  * **Ferries / Sea (`FERRY`):** Dashed (5 on, 5 off) `ferry` maritime paths.
 * **Interactive Controls:**
   * **Year & Mode Filter Bar:** Floating top pill allowing instant filtering (`All Time`, `2026`, `2025`... + toggle chips per transit mode).
   * **Pending Trips Badge:** Top-right pill showing the count of unreviewed auto-detected trips (e.g., `2 New Trips`).

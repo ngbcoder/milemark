@@ -13,7 +13,7 @@ Commit one task at a time; push when the last task of a sub-milestone is done.
 
 | Milestone | Sub-milestones |
 | :-- | :-- |
-| M0 — Project scaffolding | 0.1–0.11 |
+| M0 — Project scaffolding | 0.1–0.12 |
 | M1 — Core data & offline lookup | 1.1–1.13 |
 | M2 — 3D dark-mode globe | 2.1–2.12 |
 | M3 — Passport stats & importers | 3.1–3.9 |
@@ -34,6 +34,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.1.5 Track the `todo.md` symlink — _done: lowercase alias points at `Todo.md`_
 - [x] 0.1.6 Verify GitHub remote and push — _done: `gh` authenticated, `git push --dry-run` clean_
 - [x] 0.1.7 Restructure `Todo.md` into granular milestones — _done: three levels, one action per task_
+- [x] 0.1.8 Resolve every Open Decision with the user — _done: eight decisions plus the onboarding shape recorded below_
 
 ### 0.2 Gradle project
 - [ ] 0.2.1 Add Gradle wrapper pinned to a stable 8.x release — _done when `./gradlew --version` prints the pinned version_
@@ -48,10 +49,10 @@ Open decisions that block work are listed at the bottom and referenced by task.
 ### 0.3 App module & build config
 - [ ] 0.3.1 Create `app/build.gradle.kts` with `com.android.application` — _done when Gradle configures the module_
 - [ ] 0.3.2 Apply Kotlin Android and Compose compiler plugins — _done when Kotlin and Compose tasks appear_
-- [ ] 0.3.3 Set `namespace` — _blocked by Open Decision 6 (package id)_
-- [ ] 0.3.4 Set `applicationId` — _blocked by Open Decision 6 (package id)_
+- [ ] 0.3.3 Set `namespace` to `org.hoid.milemark` — _done when the module configures_
+- [ ] 0.3.4 Set `applicationId` to `org.hoid.milemark` — _done when the debug APK installs_
 - [ ] 0.3.5 Set `compileSdk` to the latest stable API — _done when configuration resolves_
-- [ ] 0.3.6 Set `minSdk` — _blocked by Open Decision 7_
+- [ ] 0.3.6 Set `minSdk` to 26 (Android 8.0) — _done when configuration resolves_
 - [ ] 0.3.7 Set `targetSdk` to the latest stable API — _done when configuration resolves_
 - [ ] 0.3.8 Enable the Compose build feature and set JVM target 17 — _done when Kotlin compiles_
 - [ ] 0.3.9 Add Compose BOM, Material 3, activity-compose and lifecycle-runtime-compose — _done when imports resolve_
@@ -64,15 +65,15 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 0.3.16 Verify `./gradlew :app:assembleDebug` — _done when a debug APK is produced_
 
 ### 0.4 Color tokens (ui.md §3.1–3.2)
-- [ ] 0.4.1 Add base tokens `ground`, `navy`, `blue`, `orange`, `green` — _done when `Color.kt` compiles_
+- [ ] 0.4.1 Add base tokens `ground`, `navy`, `blue`, `orange`, `green` from `ui.md §3.1`, retiring the old palette — _done when `Color.kt` compiles and no old hex remains_
 - [ ] 0.4.2 Add derived tints `navy-deep`, `navy-raised`, `line`, `line-strong`, `text`, `text-muted`, `flight-tint`, `ferry` — _done when all tokens are defined once_
 - [ ] 0.4.3 Build the dark Material 3 `ColorScheme` from tokens — _done when `MaterialTheme` uses it_
 - [ ] 0.4.4 Add transit-mode → color mapping for flight, train, car, bus, ferry, other — _done when all six resolve_
 - [ ] 0.4.5 Add mode line-style metadata (solid, dashed 5-on/5-off, lift, glow) — _done when every mode maps to a color and style_
 - [ ] 0.4.6 Add semantic aliases (primary, success, attention) — _done when the theme uses them_
-- [ ] 0.4.7 Finalize the ferry color — _blocked by Open Decision 1_
-- [ ] 0.4.8 Decide light-theme support — _blocked by Open Decision 3_
-- [ ] 0.4.9 Confirm the palette authority and retire the old palette if agreed — _blocked by Open Decisions 4 and 5_
+- [ ] 0.4.7 Finalize the ferry color as pale dashed `#CFD8F0`, with no sixth color — _done when the token and dash metadata match_
+- [ ] 0.4.8 Confirm v1 is dark-only — _done when no light color scheme is referenced_
+- [ ] 0.4.9 Confirm `ui.md` is authoritative for UI colors and retire the old palette — _done when `design.md` points at `ui.md §3.2`_
 
 ### 0.5 Typography, shape, spacing (ui.md §3.3–3.4)
 - [ ] 0.5.1 Bundle Inter (variable or static weights) — _done when the font loads in Compose_
@@ -133,13 +134,26 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 0.10.9 Wire the start destination and back behavior — _done when the back stack behaves correctly_
 - [ ] 0.10.10 Apply the theme wrapper with system bar colors — _done when bars match `ground`_
 - [ ] 0.10.11 Verify every destination is reachable without a drag gesture — _done when the walkthrough passes_
-- [ ] 0.10.12 Finalize the navigation pattern — _blocked by Open Decision 2_
+- [ ] 0.10.12 Use the passport-button-on-the-globe pattern to reach Passport and Settings — _done when the top bar navigates without a bottom bar_
 
-### 0.11 Scaffolding verification
-- [ ] 0.11.1 `./gradlew :app:assembleDebug` is green — _done when the APK builds_
-- [ ] 0.11.2 Launch on an emulator and visit all five destinations — _done when there are no crashes_
-- [ ] 0.11.3 Scan the dependency tree for telemetry, ads and account SDKs — _done when none are present_
-- [ ] 0.11.4 Confirm every M0 task is `[x]` or explicitly blocked in this file — _done when the milestone audit is clean_
+### 0.11 First-run onboarding
+- [ ] 0.11.1 Add a first-launch gate that opens onboarding while units are unset — _done when a fresh install shows it_
+- [ ] 0.11.2 Build the welcome step with a title, one-line pitch and Continue — _done when it renders_
+- [ ] 0.11.3 Build the units step with km and mi choices — _done when both select_
+- [ ] 0.11.4 Build the home base step using the offline place picker — _done when a place saves_
+- [ ] 0.11.5 Add the optional detection intro step with "Not now" — _done when skipping leaves detection off_
+- [ ] 0.11.6 Persist units, home base and the detection choice in DataStore — _done when they survive restart_
+- [ ] 0.11.7 Skip onboarding once it has been completed — _done when it never reappears_
+- [ ] 0.11.8 Add step progress and back behavior — _done when no step traps the user_
+- [ ] 0.11.9 Land on the Globe after completion — _done when the back stack is correct_
+- [ ] 0.11.10 Check dark theme, contrast and 200% type on every step — _done when the audit passes_
+- [ ] 0.11.11 Handle an app kill mid-onboarding — _done when it resumes or restarts cleanly_
+
+### 0.12 Scaffolding verification
+- [ ] 0.12.1 `./gradlew :app:assembleDebug` is green — _done when the APK builds_
+- [ ] 0.12.2 Launch on an emulator and visit all five destinations — _done when there are no crashes_
+- [ ] 0.12.3 Scan the dependency tree for telemetry, ads and account SDKs — _done when none are present_
+- [ ] 0.12.4 Confirm every M0 task is `[x]` — _done when the milestone audit is clean_
 
 ---
 
@@ -255,7 +269,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 
 ### 1.11 Manual entry: distance & validation
 - [ ] 1.11.1 Recompute distance live when a place changes — _done when the readout updates_
-- [ ] 1.11.2 Show distance in the active unit (km default) — _done when switching units reformats it_
+- [ ] 1.11.2 Show distance in the unit chosen during onboarding (km/mi) — _done when switching units reformats it_
 - [ ] 1.11.3 Show the calculation method label — _done when it matches the mode_
 - [ ] 1.11.4 Show an inline error when arrival precedes departure — _done when Save blocks_
 - [ ] 1.11.5 Show an inline error for unresolved places — _done when Save blocks_
@@ -328,7 +342,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 2.5.3 Draw solid flight color with a soft glow — _done when it matches `flight-tint`_
 - [ ] 2.5.4 Test a long-haul route across the date line — _done when the arc does not wrap wrongly_
 - [ ] 2.5.5 Verify antimeridian splitting — _done when no line cuts through the globe_
-- [ ] 2.5.6 Confirm the route color authority — _blocked by Open Decision 5_
+- [ ] 2.5.6 Confirm route colors come from `ui.md §3.2`, not `design.md` — _done when no old route hex is used_
 
 ### 2.6 Ground & sea routes (ui.md §3.2)
 - [ ] 2.6.1 Draw train routes as solid orange — _done when they match the token_
@@ -338,7 +352,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 2.6.5 Draw ferry routes dashed 5-on/5-off — _done when the pattern is visible_
 - [ ] 2.6.6 Give the `other` mode a distinct fallback style — _done when it renders_
 - [ ] 2.6.7 Verify all five real modes are distinguishable — _done when a side-by-side check passes_
-- [ ] 2.6.8 Finalize the ferry color — _blocked by Open Decision 1_
+- [ ] 2.6.8 Confirm ferry uses pale dashed `#CFD8F0` — _done when it matches the token and dash pattern_
 
 ### 2.7 Draw-in & endpoints (ui.md §7)
 - [ ] 2.7.1 Draw endpoint nodes in `text` color — _done when they are visible on all routes_
@@ -624,7 +638,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [ ] 5.3.7 Verify offline behavior on every screen — _done when no screen blocks on the network_
 
 ### 5.4 Release
-- [ ] 5.4.1 Finalize min and target SDK — _done when `minSdk` matches Open Decision 7_
+- [ ] 5.4.1 Finalize `minSdk` at 26 and `targetSdk` at the latest stable — _done when the build config matches_
 - [ ] 5.4.2 Add the release signing config — _done when a signed bundle builds_
 - [ ] 5.4.3 Add R8/ProGuard rules for Room and MapLibre — _done when a release build runs clean_
 - [ ] 5.4.4 Smoke-test the release build — _done when all core flows pass_
@@ -635,15 +649,18 @@ Open decisions that block work are listed at the bottom and referenced by task.
 
 ---
 
-## Open Decisions
+## Decisions
 
-Resolve these with the user before starting the tasks that reference them. Do not pick a default.
+All decisions are resolved. No task is blocked.
 
-1. **Ferry color** — keep the pale dashed `ferry` `#CFD8F0`, or add a sixth palette color? Blocks 0.4.7, 2.6.8.
-2. **Navigation pattern** — passport button on the globe (current) or bottom navigation? Blocks 0.10.12.
-3. **Light theme** — dark only in v1, or ship a light theme too? Blocks 0.4.8, 0.5.x.
-4. **Old palette** — retire `#121113`, `#6096BA`, `#A3CEF1`, `#FDCA40` in favor of `ui.md §3.1`? Blocks 0.4.1, 0.4.9.
-5. **Route color authority** — `design.md` §3.1 route colors differ from `ui.md` §3.2; confirm `ui.md` is authoritative for UI. Blocks 2.5.6, 0.4.9.
-6. **Package / applicationId** — which reverse-domain id should the app ship under? Blocks 0.3.3, 0.3.4.
-7. **minSdk** — API 26 (Android 8), 29 (Android 10) or 31 (Android 12)? Affects reach and APIs. Blocks 0.3.6, 5.4.1.
-8. **Default units** — kilometres or miles for a fresh install? Blocks 1.11.2.
+| # | Decision | Choice |
+| :-- | :-- | :-- |
+| 1 | Ferry color | Keep the pale dashed `ferry` `#CFD8F0`; no sixth palette color |
+| 2 | Navigation pattern | Passport button on the globe; no bottom navigation |
+| 3 | Light theme | Dark only for v1 |
+| 4 | Old palette | Retired; `ui.md §3.1` is the only palette |
+| 5 | Route color authority | `ui.md §3.2` is authoritative for UI colors and line styles |
+| 6 | Package / applicationId | `org.hoid.milemark` |
+| 7 | minSdk | 26 (Android 8.0) |
+| 8 | Default units | Asked in first-run onboarding |
+| 9 | Onboarding | Full welcome: welcome, units, home base, optional detection intro |
