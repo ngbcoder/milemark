@@ -47,7 +47,7 @@ Open decisions that block work are listed at the bottom and referenced by task.
 - [x] 0.2.8 Verify `./gradlew help` on a clean checkout — _done when the wrapper downloads and exits 0_
 
 ### 0.3 App module & build config
-- [ ] 0.3.1 Create `app/build.gradle.kts` with `com.android.application` — _done when Gradle configures the module_
+- [x] 0.3.1 Create `app/build.gradle.kts` with `com.android.application` — _done when Gradle configures the module_
 - [ ] 0.3.2 Apply Kotlin Android and Compose compiler plugins — _done when Kotlin and Compose tasks appear_
 - [ ] 0.3.3 Set `namespace` to `org.hoid.milemark` — _done when the module configures_
 - [ ] 0.3.4 Set `applicationId` to `org.hoid.milemark` — _done when the debug APK installs_
